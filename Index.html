@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ApexPlanet Internship Task 2</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<h1 class="logo">ApexPlanet Task</h1>
+
+<ul>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#todo">To-Do</a></li>
+</ul>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<h2>Intermediate HTML, CSS & JavaScript</h2>
+
+<p>Responsive Design • Form Validation • Dynamic To-Do List</p>
+
+</section>
+
+
+<!-- CONTACT FORM -->
+
+<section id="contact" class="section">
+
+<div class="card">
+
+<h2>Contact Form</h2>
+
+<form id="contactForm">
+
+<input type="text" id="name" placeholder="Full Name">
+
+<input type="email" id="email" placeholder="Email Address">
+
+<textarea id="message" placeholder="Your Message"></textarea>
+
+<button type="submit">Submit Message</button>
+
+<p id="formMsg"></p>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- TODO SECTION -->
+
+<section id="todo" class="section">
+
+<div class="card todoCard">
+
+<h2>Dynamic To-Do List</h2>
+
+<div class="todoInput">
+
+<input type="text" id="taskInput" placeholder="Type your task here...">
+
+<button onclick="addTask()">Add Task</button>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 ApexPlanet Internship Project</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
